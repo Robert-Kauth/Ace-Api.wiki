@@ -6,7 +6,7 @@
 ## 4. Reviews
 * Logged in users can review and rate APIs
 ## 5. Implementation Status
-* Logged in users set an Implementation Status on an API (Implemented, Currently Implementing, Want to Implement)
+* Logged in users can set an Implementation Status on an API (Implemented, Currently Implementing, Want to Implement)
 ## 6. Hosting on Heroku
 ## 7. A production README file for your GitHub repository containing
 * Brief explanation of what the app is and does
