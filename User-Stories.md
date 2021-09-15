@@ -29,35 +29,38 @@
          * So that I can easily log out to keep my information secure.
 
 
-### APIs
-#### Viewing APIs 
+## APIs
+### Viewing APIs 
 * As a logged in or logged out user, I want to be able to view APIs
    * When I am on the `/apis` page: 
       * I can view ten random APIs
          * So I can read the description and learn about various APIs 
 * As a logged in or logged out user, I want to be able to view a specific API
-     * When I am on the `/apis:id` page
+     * When I am on the `/apis/:id` page
         * I want to read its description, reviews, and ratings
         * I want to click to the API's website (a tag with href to api's docs)
            * So I can learn more about a specific API 
 
-### Toolbox
-#### Create toolboxes 
+## Toolbox
+### Create toolboxes 
   * As a logged in user, I want to be able to create custom toolboxes 
-    when I'm on the **/create-toolbox** page i can create a new toolbox to organize my api's
-    * I get redirected to **"/users/:toolboxId"**
+     * When I'm on the `/create-toolbox` page: 
+        * I can create a new API toolbox 
+           * So I can organize APIs 
 
-#### Viewing APIs user has implemented **"/users/:toolboxId"**
+### Viewing APIs user has implemented **"/users/:toolboxId"**
  * As a logged in user, I want to be able to view my toolboxes from the homepage **"/"**
    * I want to be able to see and click on all of my toolboxes from the homepage
  * when I click on my toolbox, I can see all the apis in my toolbox 
 
-#### Update toolbox **"/users/:toolboxId"**
+### Update toolbox **"/users/:toolboxId"**
  * As a logged in user, I want to be able to:
    * edit toolbox name
    * add a new API to an existing toolbox
    * Remove APIs from the current toolbox
 
-#### Delete
- * As a logged in user i want to be able to delete the toolboxes I've created when i'm on the **"/users/:toolboxId"** page
-    * When I click the "delete toolbox" button, I expect the toolbox to delete and observe the deletion
+### Delete
+ * As a logged in user i want to be able to delete the toolboxes I've created
+    * When i'm on the `/users/:toolboxId` page:
+       * I can click "Delete" to delete a Toolbox I previously created
+          * So I can easily delete unwanted Toolboxes 
