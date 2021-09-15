@@ -2,7 +2,7 @@ Welcome to the goodreads-express-project wiki!
 
 GoodApi (or whatever we wanna name it), a [GoodReads](https://www.goodreads.com/) clone, is an application that allows users to search for APIs, create lists of APIs, and rate and review them.
 
-## Feature List
+## [Feature List](https://github.com/mkoerner570/goodreads-express-project/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## User Stories and Acceptance Criteria
