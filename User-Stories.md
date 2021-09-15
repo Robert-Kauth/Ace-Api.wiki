@@ -30,13 +30,16 @@
 
 
 ### APIs
-#### Viewing APIs **"/"** and **"/apis/:id"**
+#### Viewing APIs 
 * As a logged in or logged out user, I want to be able to view APIs
-  *when I am on the **"/"** page I can view ten random APIs
-* As a logged in or logged out user, I want to be able to view a specific API when I click on a specific API's page **"/apis/:id"**
-  * and I want to read it's reviews 
-    * I want to be able to click to the API's website (a tag with href to api's docs)
-  * In this page I can view the API's full description
+   * When I am on the `/apis` page: 
+      * I can view ten random APIs
+         * So I can read the description and learn about various APIs 
+* As a logged in or logged out user, I want to be able to view a specific API
+     * When I am on the `/apis:id` page
+        * I want to read its description, reviews, and ratings
+        * I want to click to the API's website (a tag with href to api's docs)
+           * So I can learn more about a specific API 
 
 ### Toolbox
 #### Create toolboxes 
