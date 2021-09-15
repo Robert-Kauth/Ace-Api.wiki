@@ -27,3 +27,24 @@
    * While on any page of the site:
       * I can log out of my account and be redirected to a page displaying APIs.
          * So that I can easily log out to keep my information secure.
+
+
+### APIs
+#### Viewing APIs /apis and /apis/:id
+* As a logged in or logged out user, I want to be able to view APIs
+  -when I am on the /apis page I can view ten random APIs
+    -so I can read the description of the API /apis/:id
+* As a logged in or logged out user, I want to be able to view a specific API
+  -I want to click into a specific API's page /apis/:id
+  -and I want to read it's reviews /apis/:id
+    -and click to the API's website
+
+### Toolbox
+#### Viewing APIs user has implemented
+* As a logged in user, I want to be able to view my toolboxes
+  - I want to be able to see and click on all of my toolboxes from the homepage
+#### Update toolbox
+* I want to be able to edit toolbox name
+  - add a new API to an existing toolbox
+  - Remove APIs from the current toolbox
+####
