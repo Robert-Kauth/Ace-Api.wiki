@@ -14,5 +14,5 @@ Schema of the PostgresQL database
 ## [API Documentation](https://github.com/mkoerner570/goodreads-express-project/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## Frontend Routes
+## [Frontend Routes](https://github.com/mkoerner570/goodreads-express-project/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
