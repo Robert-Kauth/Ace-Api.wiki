@@ -37,14 +37,25 @@
 * As a logged in or logged out user, I want to be able to view a specific API
   -I want to click into a specific API's page /apis/:id
   -and I want to read it's reviews /apis/:id
-    -and click to the API's website
+    -and click to the API's website (a tag with href to api's docs)
+  -In this page I can view the API's full description
 
 ### Toolbox
+#### Create toolboxes 
+  - As a logged in user, I want to be able to create custom toolboxes 
+    when I'm on the **/create-toolbox** page i can create a new toolbox to organize my api's
+    --> redirect to **/users/:toolboxId**
+
 #### Viewing APIs user has implemented
-* As a logged in user, I want to be able to view my toolboxes
+* As a logged in user, I want to be able to view my toolboxes from the homepage **/**
   - I want to be able to see and click on all of my toolboxes from the homepage
-#### Update toolbox
+  - when I click on my toolbox, I can see all the apis in my toolbox **/users/:toolboxId**
+
+#### Update toolbox **/users/:toolboxId**
 * I want to be able to edit toolbox name
   - add a new API to an existing toolbox
   - Remove APIs from the current toolbox
-####
+
+#### Delete
+* As a logged in user i want to be able to delete the toolboxes I've created when i'm on the **/users/:toolboxId** page
+  - When I click the "delete toolbox" button, I expect the toolbox to delete and observe the deletion
