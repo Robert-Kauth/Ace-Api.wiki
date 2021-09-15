@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/mkoerner570/goodreads-express-project/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## Database Schema
+## [Database Schema](https://github.com/mkoerner570/goodreads-express-project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## API Documentation
