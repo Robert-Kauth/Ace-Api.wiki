@@ -5,7 +5,7 @@ GoodApi (or whatever we wanna name it), a [GoodReads](https://www.goodreads.com/
 ## [Feature List](https://github.com/mkoerner570/goodreads-express-project/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## User Stories and Acceptance Criteria
+## [User Stories and Acceptance Criteria](https://github.com/mkoerner570/goodreads-express-project/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## Database Schema
