@@ -1,7 +1,7 @@
 ## Users
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-   * When I'm on the /signup page:
+   * When I'm on the **/signup** page:
       * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
       * I would like the website to log me in upon successful completion of the sign-up form.
          * So that I can seamlessly access the site's functionality
@@ -10,7 +10,7 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the /login page:
+   * When I'm on the **/login** page:
        * I would like to be able to enter my email and password on a clearly laid out form.
        * I would like the website to log me in upon successful completion of the log-in form.
             * So that I can seamlessly access the site's functionality
@@ -18,8 +18,8 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
           * So that I can try again without needing to refill forms I entered valid data into.
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the /signup or /login pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the **/signup** and **/login** pages to allow me to visit the site as a guest without signing up or logging in.
+   * When I'm on either the **/signup** or **/login** pages:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
 ### Log Out
@@ -30,32 +30,31 @@
 
 
 ### APIs
-#### Viewing APIs /apis and /apis/:id
+#### Viewing APIs **/** and **/apis/:id**
 * As a logged in or logged out user, I want to be able to view APIs
-  -when I am on the /apis page I can view ten random APIs
-    -so I can read the description of the API /apis/:id
-* As a logged in or logged out user, I want to be able to view a specific API
-  -I want to click into a specific API's page /apis/:id
-  -and I want to read it's reviews /apis/:id
-    -and click to the API's website (a tag with href to api's docs)
-  -In this page I can view the API's full description
+  *when I am on the **/** page I can view ten random APIs
+* As a logged in or logged out user, I want to be able to view a specific API when I click on a specific API's page **/apis/:id**
+  * and I want to read it's reviews 
+    * I want to be able to click to the API's website (a tag with href to api's docs)
+  * In this page I can view the API's full description
 
 ### Toolbox
 #### Create toolboxes 
-  - As a logged in user, I want to be able to create custom toolboxes 
+  * As a logged in user, I want to be able to create custom toolboxes 
     when I'm on the **/create-toolbox** page i can create a new toolbox to organize my api's
-    --> redirect to **/users/:toolboxId**
+    * I get redirected to **/users/:toolboxId**
 
-#### Viewing APIs user has implemented
-* As a logged in user, I want to be able to view my toolboxes from the homepage **/**
-  - I want to be able to see and click on all of my toolboxes from the homepage
-  - when I click on my toolbox, I can see all the apis in my toolbox **/users/:toolboxId**
+#### Viewing APIs user has implemented **/users/:toolboxId**
+ * As a logged in user, I want to be able to view my toolboxes from the homepage **/**
+   * I want to be able to see and click on all of my toolboxes from the homepage
+ * when I click on my toolbox, I can see all the apis in my toolbox 
 
 #### Update toolbox **/users/:toolboxId**
-* I want to be able to edit toolbox name
-  - add a new API to an existing toolbox
-  - Remove APIs from the current toolbox
+ * As a logged in user, I want to be able to:
+   * edit toolbox name
+   * add a new API to an existing toolbox
+   * Remove APIs from the current toolbox
 
 #### Delete
-* As a logged in user i want to be able to delete the toolboxes I've created when i'm on the **/users/:toolboxId** page
-  - When I click the "delete toolbox" button, I expect the toolbox to delete and observe the deletion
+ * As a logged in user i want to be able to delete the toolboxes I've created when i'm on the **/users/:toolboxId** page
+    * When I click the "delete toolbox" button, I expect the toolbox to delete and observe the deletion
