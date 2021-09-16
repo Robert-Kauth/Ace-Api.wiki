@@ -49,9 +49,13 @@
            * So I can organize APIs 
 
 ### Viewing APIs user has implemented **"/users/:toolboxId"**
- * As a logged in user, I want to be able to view my toolboxes from the homepage **"/"**
-   * I want to be able to see and click on all of my toolboxes from the homepage
- * when I click on my toolbox, I can see all the apis in my toolbox 
+ * As a logged in user, I want to be able to view all my toolboxes from the homepage
+    * When i'm on the `/apis` page:
+       * I want to be able to see and click on all of my toolboxes from the homepage
+          * So I can see my organized list of Toolboxes and quickly navigate to one
+   * When i'm on the `/users/:toolboxId` page:
+      * I can see all the APIs in my Toolbox 
+         * So I can see an organized list of specific APIs I've added to the Toolbox 
 
 ### Update toolbox **"/users/:toolboxId"**
  * As a logged in user, I want to be able to:
