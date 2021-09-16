@@ -55,15 +55,38 @@
    * When I'm on the `/users/:toolboxId` page:
       * I can see all the APIs in my Toolbox 
          * So I can see an organized list of specific APIs I've added to the Toolbox 
-
 ### Update Toolbox
  * As a logged in user, I want to be able to modify a Toolbox
     * When i'm on the `/users/:toolboxId` page:
        * I can edit the Toolbox (update the name or add/remove APIs to the Toolbox)  
           * So I can make any necessary adjustments to the Toolbox
-
 ### Delete
- * As a logged in user i want to be able to delete the Toolboxes I've created
+ * As a logged in user I want to be able to delete the Toolboxes I've created
     * When i'm on the `/users/:toolboxId` page:
        * I can click "Delete" to delete a Toolbox I previously created
           * So I can easily delete unwanted Toolboxes 
+
+
+## Reviews
+### Create Reviews 
+  * As a logged in user, I want to be able to create reviews 
+     * When I'm on the `xxx` page: 
+        * I can xxx 
+           * So I can xxx 
+
+### Viewing Reviews 
+ * As a logged in user, I want to be able to view all reviews for APIs
+    * When I'm on the `xxx` page:
+       * I want to be able xxx
+          * So I can xxx
+### Update Toolbox
+ * As a logged in user, I want to be able to modify a review
+    * When i'm on the `xxx` page:
+       * I can xxx
+          * So I can xxx
+
+### Delete
+ * As a logged in user I want to be able to delete the reviews I've created
+    * When i'm on the `xxx` page:
+       * I can click xxx
+          * So I can xxx 
