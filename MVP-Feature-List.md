@@ -16,7 +16,7 @@
 * All users can read reviews
 
 ## 5. Implementation Status
-* Logged in users can create and update an Implementation Status on an API (Implemented, Currently Implementing, Want to Implement)
+* Logged in users can read, create, and update an Implementation Status on an API (Implemented, Currently Implementing, Want to Implement)
 
 ## 6. Hosting on Heroku
 
