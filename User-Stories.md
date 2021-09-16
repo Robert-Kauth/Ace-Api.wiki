@@ -42,28 +42,28 @@
 
 ## Toolbox
 ### Create Toolboxes 
-  * As a logged in user, I want to be able to create custom toolboxes 
+  * As a logged in user, I want to be able to create custom Toolboxes 
      * When I'm on the `/create-toolbox` page: 
         * I can create a new API toolbox 
            * So I can organize APIs 
 
-### Viewing APIs user has implemented 
- * As a logged in user, I want to be able to view all my toolboxes from the homepage
+### Viewing Toolboxes 
+ * As a logged in user, I want to be able to view all my Toolboxes from the homepage
     * When I'm on the `/apis` page:
-       * I want to be able to see and click on all of my toolboxes from the homepage
+       * I want to be able to see and click on all of my Toolboxes from the homepage
           * So I can see my organized list of Toolboxes and quickly navigate to one
    * When I'm on the `/users/:toolboxId` page:
       * I can see all the APIs in my Toolbox 
          * So I can see an organized list of specific APIs I've added to the Toolbox 
 
-### Update toolbox **"/users/:toolboxId"**
+### Update Toolbox
  * As a logged in user, I want to be able to modify a Toolbox
     * When i'm on the `/users/:toolboxId` page:
        * I can edit the Toolbox (update the name or add/remove APIs to the Toolbox)  
           * So I can make any necessary adjustments to the Toolbox
 
 ### Delete
- * As a logged in user i want to be able to delete the toolboxes I've created
+ * As a logged in user i want to be able to delete the Toolboxes I've created
     * When i'm on the `/users/:toolboxId` page:
        * I can click "Delete" to delete a Toolbox I previously created
           * So I can easily delete unwanted Toolboxes 
