@@ -70,40 +70,40 @@
 ## Reviews
 ### Create Reviews 
   * As a logged in user, I want to be able to create reviews 
-     * When I'm on the `xxx` page: 
-        * I can xxx 
-           * So I can xxx 
+     * When I'm on the `/apis/:id` page I can click "create review" to: 
+        * take me to `/reviews/create` page to create review
+           * So I can submit a review
 
 ### Viewing Reviews 
  * As a logged in user, I want to be able to view all reviews for APIs
-    * When I'm on the `xxx` page:
-       * I can xxx
-          * So I can xxx
+    * When I'm on the `/apis/:id` page:
+       * I can see all reviews
+          * So I can an informed decision about using an API
 ### Update Reviews
  * As a logged in user, I want to be able to modify a review
-    * When I'm on the `xxx` page:
-       * I can xxx
-          * So I can xxx
+    * When I'm on the `/reviews/:id/update` page:
+       * I can change my review
+          * So I can fix any errors or add anything new I came across
 
 ### Delete Reviews
  * As a logged in user I want to be able to delete the reviews I've created
-    * When I'm on the `xxx` page:
-       * I can click xxx
-          * So I can xxx 
+    * When I'm on the `/reviews/:id/delete` page:
+       * I can click delete
+          * So I can delete the review
 
 ## Implementation Status
 ### Create Implementation Status 
   * As a logged in user, I want to be able to create an Implementation Status for an API
-     * When I'm on the `xxx` page: 
-        * I can xxx 
-           * So I can xxx 
+     * When I'm on the `/api/:id` page: 
+        * I can click the implementation button 
+           * So I can select its status 
 ### Viewing Implementation Status 
  * As a logged in user, I want to be able to view the Implementation Status for APIs
-    * When I'm on the `xxx` page:
-       * I can xxx
-          * So I can xxx
+     * When I'm on the `/api/:id` page: 
+        * I can view the implementation button 
+           * So I can see status 
 ### Update Implementation Status
  * As a logged in user, I want to be able to modify an Implementation Status
-    * When I'm on the `xxx` page:
-       * I can xxx
-          * So I can xxx
+     * When I'm on the `/api/:id` page: 
+        * I can click the implementation button 
+           * So I can update its status 
