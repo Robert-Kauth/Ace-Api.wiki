@@ -92,6 +92,11 @@
           * So I can xxx 
 
 ## Implementation Status
+### Create Implementation Status 
+  * As a logged in user, I want to be able to create an Implementation Status for an API
+     * When I'm on the `xxx` page: 
+        * I can xxx 
+           * So I can xxx 
 ### Viewing Implementation Status 
  * As a logged in user, I want to be able to view the Implementation Status for APIs
     * When I'm on the `xxx` page:
