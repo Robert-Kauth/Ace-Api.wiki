@@ -2,7 +2,7 @@
 
 **Login Page**
 
-This page displays a login page
+This page displays a login page with a separate demo button to access site as a logged in demo user
 * `GET /login`
 * `Post /login`
 * `POST /login/demo`
