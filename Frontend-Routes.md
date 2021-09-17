@@ -21,7 +21,7 @@ This page displays home, which will display ten random APIs. For logged in users
 * `GET /`
 
 ## `/apis/:id`
-This page displays a info about a specific api, including button to delete user's review
+This page displays info about a specific api, including a button to delete a user's review
 * `GET /apis/:id`
 
 ## `/create-toolbox`
@@ -35,7 +35,7 @@ This page displays a user's custom toolbox contents
 * `POST /users/:toolboxId` <-- for toolbox name edit
 
 ## `/reviews/create`
-This page directs to a form to create a review
+This displays a form to create a review
 * `GET /reviews/create`
 * `POST /reviews/create`
 
