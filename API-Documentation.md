@@ -12,6 +12,7 @@ A logged in user may select an implementation status for an api that will persis
 * `POST /implementations/:id`
 * `PATCH /implementations/:id`
 
-
+## `Toolboxes`
+A logged in user may delete a toolbox
 * `DELETE /users/:toolboxId`
 
