@@ -1,4 +1,5 @@
 # Database Schema
+![Database Schema](https://raw.githubusercontent.com/mkoerner570/goodreads-express-project/main/images/database-schema.png)
 
 ## Users
 
