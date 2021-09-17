@@ -9,3 +9,22 @@
 | user_name       | string    | not null, unique      |
 | email           | string    | not null, unique      |
 | hashed_password | string    | not null              |
+
+## APIs
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| url         | string    | not null, unique      |
+| free        | boolean   | not null              |
+| description | string    | not null              |
+| tags_id     | integer   | not null, foreign key |
+* `tags_id` references `tags` table
+
+## Tags
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
