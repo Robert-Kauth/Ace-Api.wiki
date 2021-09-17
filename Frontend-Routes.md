@@ -32,8 +32,10 @@ This page displays a form to create a custom toolbox
 ## `/users/:toolboxId`
 This page displays a user's custom toolbox contents
 * `GET /users/:toolboxId`
-* `POST /users/:toolboxId`
+* `POST /users/:toolboxId` <-- for toolbox name edit
 * `DELETE /users/:toolboxId`
+
+## `/
 
 ## `/reviews/create`
 This page directs to a form to create a review
