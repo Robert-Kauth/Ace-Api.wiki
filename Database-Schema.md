@@ -18,6 +18,7 @@
 | url         | string    | not null, unique      |
 | free        | boolean   | not null              |
 | description | string    | not null              |
+| logo_url    | string    |                       |
 | tags_id     | integer   | not null, foreign key |
 * `tags_id` references `tags` table
 
