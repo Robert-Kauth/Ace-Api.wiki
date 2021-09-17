@@ -14,6 +14,7 @@ This page displays a login page with a separate demo button to access site as a 
 This page displays a login page
 * `GET /signup`
 * `Post /signup`
+* `POST /signup/demo`
 
 ## `/`
 This page displays home
