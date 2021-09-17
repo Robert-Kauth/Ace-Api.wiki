@@ -14,3 +14,6 @@ A logged in user may select an implementation status for an api that will persis
 
 
 * `DELETE /users/:toolboxId`
+
+
+* `DELETE /reviews/:id`
