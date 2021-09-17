@@ -22,7 +22,6 @@ This page displays home
 ## `/apis/:id`
 This page displays a info about a specific api, including button to delete user's review
 * `GET /apis/:id`
-* `DELETE /reviews/:id`
 
 ## `/create-toolbox`
 This page displays a form to create a custom toolbox
