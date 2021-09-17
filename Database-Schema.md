@@ -45,3 +45,12 @@
 | user_id     | integer   | not null, foreign key |
 | name        | string    | not null              |
 * `user_id` references `users` table
+
+## Implementations
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| toolbox_id  | integer   | not null, foreign key |
+| api_id      | integer   | not null, foreign key |
+* `toolbox_id` references `toolboxes` table
+* `api_id` references `apis` table
