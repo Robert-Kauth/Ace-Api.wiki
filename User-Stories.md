@@ -31,7 +31,7 @@
 ## APIs
 ### Viewing APIs 
 * As a logged in or logged out user, I want to be able to view APIs
-   * When I am on the `/apis` page: 
+   * When I am on the `/` page: 
       * I can view ten random APIs
          * So I can read the description and learn about various APIs 
 * As a logged in or logged out user, I want to be able to view a specific API
@@ -49,7 +49,7 @@
 
 ### Viewing Toolboxes 
  * As a logged in user, I want to be able to view all my Toolboxes from the homepage
-    * When I'm on the `/apis` page:
+    * When I'm on the `/` page:
        * I can see and click on all of my Toolboxes from the homepage
           * So I can see my organized list of Toolboxes and quickly navigate to one
    * When I'm on the `/users/:toolboxId` page:
