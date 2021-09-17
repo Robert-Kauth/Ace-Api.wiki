@@ -11,6 +11,7 @@ A logged in user may delete one of their reviews and remove it from the page's l
 A logged in user may select an implementation status for an api that will persist in their toolbox
 * `POST /implementations/:id`
 * `PATCH /implementations/:id`
+* `DELETE /implementations/:id`
 
 ## `Toolboxes`
 A logged in user may delete a toolbox
