@@ -37,3 +37,10 @@
 | rating      | integer   | not null              |
 * `user_id` references `users` table
 * `api_id` references `apis` table
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| name        | string    | not null              |
+* `user_id` references `users` table
