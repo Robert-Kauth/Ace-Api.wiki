@@ -5,7 +5,7 @@
 This page displays a login page
 * `GET /login`
 * `Post /login`
-* `GET/post /login/demo`
+* `POST /login/demo`
 
 ## `/signup`
 
