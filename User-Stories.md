@@ -18,7 +18,7 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
           * So that I can try again without needing to refill forms I entered valid data into.
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy to find and clear demo user button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
    * When I'm on either the `/signup` or `/login` pages:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
@@ -94,16 +94,16 @@
 ## Implementation Status
 ### Create Implementation Status 
   * As a logged in user, I want to be able to create an Implementation Status for an API
-     * When I'm on the `/api/:id` page: 
+     * When I'm on the `/apis/:id` page: 
         * I can click the implementation button 
            * So I can select its status 
 ### Viewing Implementation Status 
  * As a logged in user, I want to be able to view the Implementation Status for APIs
-     * When I'm on the `/api/:id` page: 
+     * When I'm on the `/apis/:id` page: 
         * I can view the implementation button 
            * So I can see status 
 ### Update Implementation Status
  * As a logged in user, I want to be able to modify an Implementation Status
-     * When I'm on the `/api/:id` page: 
+     * When I'm on the `/apis/:id` page: 
         * I can click the implementation button 
            * So I can update its status 
