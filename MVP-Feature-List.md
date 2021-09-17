@@ -6,7 +6,8 @@
 * Logged out users are directed to a page displaying several recent APIs.
 
 ## 2. APIs (READ)
-* All users can browse APIs
+* All users can browse APIs as a feed of top rated API cards on their home page.
+* ALL users can view details about a specific API on the home page.
 
 ## 3. API Toolbox(CRUD)
 * Logged in users can create, read, update and delete custom lists of APIs
