@@ -87,9 +87,9 @@
 
 ### Delete Reviews
  * As a logged in user I want to be able to delete the reviews I've created
-    * When I'm on the `/reviews/:id/delete` page:
+    * When I'm on the `/apis/:id` page:
        * I can click delete
-          * So I can delete the review
+          * So I can delete the review for the specific API
 
 ## Implementation Status
 ### Create Implementation Status 
