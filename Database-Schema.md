@@ -38,6 +38,7 @@
 * `user_id` references `users` table
 * `api_id` references `apis` table
 
+## Toolboxes
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
