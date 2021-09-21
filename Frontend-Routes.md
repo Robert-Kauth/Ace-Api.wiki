@@ -34,8 +34,8 @@ This page displays a user's custom toolbox contents
 * `GET /users/:toolboxId`
 * `POST /users/:toolboxId` <-- for toolbox name edit
 
-## `/reviews/create`
-This displays a form to create a review
+## `/apis/:id/createreview`
+This displays a form to create a review for a specific API
 * `GET /reviews/create`
 * `POST /reviews/create`
 
