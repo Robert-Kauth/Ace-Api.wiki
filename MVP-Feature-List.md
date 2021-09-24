@@ -4,7 +4,7 @@
 * Users can't use certain features without logging in (like create toolbox or write review).
 * When users navigate to the home page they see a feed of Api's and a toolbox nav bar.
 * Only logged in users can access the functionality of the toolbox nav bar.
- - Logged out users are directed to the sign in/ sign up when they attempt to use the toolbox nav bars functionality.
+* Logged out users are directed to the sign in/ sign up when they attempt to use the toolbox nav bars functionality.
 
 
 ## 2. APIs (READ)
@@ -15,11 +15,12 @@
 * Logged in users can create, read, update and delete custom lists of APIs
 
 ## 4. Reviews 
-* Logged in users can create, update and delete reviews of APIs and rate them
+* Logged in users can rate, create, update and delete reviews of APIs
 * All users can read reviews
 
 ## 5. Implementation Status
-* Logged in users can read, create, and update an Implementation Status on an API (Implemented, Currently Implementing, Want to Implement)
+* Logged in users can read, create, and update an Implementation Status on an API.
+* Default Implementation statuses are automatically created for all users on account creation (i.e.: Implemented, Currently Implementing, Want to Implement).
 
 ## 6. Hosting on Heroku
 
