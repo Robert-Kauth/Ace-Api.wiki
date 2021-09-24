@@ -2,11 +2,13 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like create toolbox or write review).
-* Logged in users are directed to their profile page which displays their toolbox(es).
-* Logged out users are directed to a page displaying several recent APIs.
+* When users navigate to the home page they see a feed of Api's and a toolbox nav bar.
+* Only logged in users can access the functionality of the toolbox nav bar.
+ - Logged out users are directed to the sign in/ sign up when they attempt to use the toolbox nav bars functionality.
+
 
 ## 2. APIs (READ)
-* All users can browse APIs as a feed of top rated API cards on their home page.
+* All users can browse APIs as a feed of Api cards on their home page.
 * ALL users can view details about a specific API on the home page.
 
 ## 3. API Toolbox(CRUD)
