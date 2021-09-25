@@ -17,11 +17,11 @@ This page displays a login page
 * `POST /signup/demo`
 
 ## `/`
-This page displays home, which will display ten random APIs. For logged in users, it will also display their Toolboxes
+This page displays home, which will display all APIs in the database. For logged in users, it will also display their Toolboxes
 * `GET /`
 
 ## `/apis/:id`
-This page displays info about a specific api, including a button to delete a user's review
+This page displays info about a specific api, including a button to edit and delete a user's review and add the API to a toolbox
 * `GET /apis/:id`
 
 ## `/create-toolbox`
