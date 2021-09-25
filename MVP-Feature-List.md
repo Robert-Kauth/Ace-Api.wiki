@@ -15,7 +15,7 @@
 * Logged in users can create, read, update and delete custom lists of APIs
 
 ## 4. Reviews 
-* Logged in users can rate, create, update and delete reviews of APIs
+* Logged in users can create, read, update and delete reviews of APIs
 * All users can read reviews
 
 ## 5. Implementation Status
