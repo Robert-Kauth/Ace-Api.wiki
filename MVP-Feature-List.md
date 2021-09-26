@@ -7,12 +7,12 @@
 * Logged out users are directed to the sign in/ sign up when they attempt to use the toolbox nav bars functionality.
 
 
-## 2. APIs (READ)
+## 2. APIs
 * All users can browse APIs as a feed of Api cards on their home page.
 * ALL users can view details about a specific API on the home page.
 
-## 3. API Toolbox(CRUD)
-* Logged in users can create, read, update and delete custom lists of APIs
+## 3. API Toolbox
+* Logged in users can create, read and delete custom lists of APIs
 
 ## 4. Reviews 
 * Logged in users can create, read, update and delete reviews of APIs
