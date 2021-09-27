@@ -58,7 +58,7 @@
 ### Update Toolbox
  * As a logged in user, I want to be able to modify a Toolbox
     * When I'm on the `/users/:toolboxId` page:
-       * I can edit the Toolbox (update the name or add/remove APIs to the Toolbox)  
+       * I can edit the Toolbox (add/remove APIs to the Toolbox)  
           * So I can make any necessary adjustments to the Toolbox
 ### Delete Toolbox
  * As a logged in user I want to be able to delete the Toolboxes I've created
