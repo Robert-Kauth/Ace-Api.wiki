@@ -61,5 +61,5 @@
 
 # searchRouter
 ## Search Page Route
-- The search page is rendered when a user utilizes the search bar in the header nav bar. It will search the database for an Api based on name or tag:
+- The search page is rendered when a user utilizes the search bar in the header nav bar. It will search the database for a case insensitive matching substring in the api's description:
   - `GET /search`
